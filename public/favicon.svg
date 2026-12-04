@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#087E9B"/>
+  <!-- Top paper feed -->
+  <path d="M20 12C20 10.8954 20.8954 10 22 10H38L44 16V24H20V12Z" fill="#FFFFFF"/>
+  <path d="M38 10V16H44L38 10Z" fill="#F4C542"/>
+  <!-- Printer main body -->
+  <rect x="12" y="23" width="40" height="22" rx="6" fill="#16B8C4"/>
+  <rect x="12" y="23" width="40" height="10" rx="5" fill="#1AD0DE" fill-opacity="0.35"/>
+  <!-- Status accent dot -->
+  <circle cx="44" cy="30" r="2.5" fill="#F4C542"/>
+  <!-- Output slot -->
+  <rect x="18" y="38" width="28" height="4" rx="2" fill="#06566B"/>
+  <!-- Emerging printed sheet -->
+  <path d="M20 39H44V52C44 53.1046 43.1046 54 42 54H22C20.8954 54 20 53.1046 20 52V39Z" fill="#FFFFFF"/>
+  <!-- Print lines on sheet -->
+  <rect x="25" y="44" width="14" height="2.4" rx="1.2" fill="#087E9B"/>
+  <rect x="25" y="48.5" width="9" height="2.4" rx="1.2" fill="#16B8C4"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "RajPrintBox",
+  "description": "Free online printing calculators, paper size converters, DPI and GSM tools, bleed and margin utilities, and print production calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

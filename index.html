@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RajPrintBox — Smart Printing Tools &amp; Print Calculators</title>
+    <meta
+      name="description"
+      content="Free online printing calculators for paper sizes, DPI, GSM, bleed, margins, print costs, ink coverage, booklets, and label layouts. Smart printing tools made simple."
+    />
+    <link rel="canonical" href="https://rajprintbox.tools/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#087E9B" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RajPrintBox" />
+    <meta property="og:url" content="https://rajprintbox.tools/" />
+    <meta property="og:title" content="RajPrintBox — Smart Printing Tools &amp; Print Calculators" />
+    <meta
+      property="og:description"
+      content="Calculate print sizes, paper dimensions, DPI, GSM, bleed, ink coverage, and print layouts with free online printing tools."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RajPrintBox — Smart Printing Tools &amp; Print Calculators" />
+    <meta
+      name="twitter:description"
+      content="Calculate print sizes, paper dimensions, DPI, GSM, bleed, ink coverage, and print layouts with free online printing tools."
+    />
+
+    <!-- Typography: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Theme initialization before paint to avoid flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('rajprintbox-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Default WebSite & Organization Structured Data -->
+    <script type="application/ld+json" id="jsonld-default">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "RajPrintBox",
+            "url": "https://rajprintbox.tools",
+            "description": "Free online printing calculators, paper size converters, DPI and GSM utilities, and print production tools.",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://rajprintbox.tools/tools?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "name": "RajPrintBox",
+            "url": "https://rajprintbox.tools",
+            "founder": {
+              "@type": "Person",
+              "name": "Raj Singh"
+            },
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "RajToolBox Network"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-white text-[#17191F] dark:bg-[#0D1117] dark:text-[#F1F5F9] antialiased selection:bg-[#087E9B]/15 selection:text-[#087E9B] dark:selection:bg-[#16B8C4]/25 dark:selection:text-[#5EEAD4]">
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width:960px;margin:2rem auto;padding:1.5rem;font-family:sans-serif;line-height:1.6;">
+        <h1>RajPrintBox — Smart Printing Tools. Made Simple.</h1>
+        <p>Free online printing calculators for paper sizes, DPI, GSM, print bleed, margins, print costs, ink coverage, booklet pages, and label sheet layouts.</p>
+        <ul>
+          <li><a href="/tools/print-cost-calculator">Print Cost Calculator</a></li>
+          <li><a href="/tools/paper-size-converter">Paper Size Converter</a></li>
+          <li><a href="/tools/gsm-calculator">GSM Calculator</a></li>
+          <li><a href="/tools/dpi-calculator">DPI Calculator</a></li>
+          <li><a href="/tools/pixels-to-print-size">Pixels to Print Size Converter</a></li>
+          <li><a href="/tools/print-bleed-calculator">Print Bleed Calculator</a></li>
+          <li><a href="/tools/print-margin-calculator">Print Margin Calculator</a></li>
+          <li><a href="/tools/ink-coverage-estimator">Ink Coverage Estimator</a></li>
+          <li><a href="/tools/booklet-page-calculator">Booklet Page Calculator</a></li>
+          <li><a href="/tools/label-sheet-layout-calculator">Label &amp; Sheet Layout Calculator</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
